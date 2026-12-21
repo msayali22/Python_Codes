@@ -1,1 +1,13 @@
+# write a program to display  : data type,memory address,size in bytes of a variable given by user.
 
+import sys
+Display= input("Enter the input: ")
+print("Data type of variable is",type(Display))
+print("Memory address of variable is", id(Display))
+print("Size in byte of variable is",sys.getsizeof(Display))
+
+# Output
+# Enter the input: hi
+# Data type of variable is <class 'str'>
+# Memory address of variable is 2087396080832
+# Size in byte of variable is 43
